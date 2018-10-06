@@ -7,3 +7,5 @@
 * Stylesheet is only partially applied (there is a 16px-tall white bar at the top) / 样式表只能部分应用 (顶部有 16px 高的白条)
     * Our current method is blocked by https://bitbucket.org/geckofx/geckofx-45.0/issues/59/systemargumentexception-with-nested-frames
     * Probably need to find some other method :(
+* Downstream proxy cannot be customized / 无法自定义下流代理
+    * Gecko does not support netsh proxy format. We are parsing it ourselves now. Probably we will never be able to fix it.
